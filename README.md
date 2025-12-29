@@ -40,7 +40,8 @@ USE prueba_tecnica;
 CREATE TABLE sucursales (
   id_sucursal INT AUTO_INCREMENT PRIMARY KEY,
   direccion VARCHAR(150) NOT NULL,
-  telefono VARCHAR(20) NOT NULL
+  telefono VARCHAR(20) NOT NULL,
+  estado TINYINT(1) DEFAULT 1;
 );
 
 ```
