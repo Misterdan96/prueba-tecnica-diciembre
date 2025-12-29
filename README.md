@@ -1,6 +1,6 @@
 # Gestión de sucursales
 
-Aplicación web  que permite **crear, listar, editar y eliminar sucursales**, desarrollada como prueba técnica utilizando **React (TypeScript)**, **Node.js (Express)** y **MySQL**.
+Aplicación web  que permite **crear, listar, editar y eliminar logicamente sucursales**, desarrollada como prueba técnica utilizando **React (TypeScript)**, **Node.js (Express)** y **MySQL**.
 
 ---
 
@@ -75,4 +75,3 @@ POST	/api/sucursales  	    Crear sucursal
 
 PUT	    /api/sucursales/:id	    Editar sucursal
 
-DELETE	/api/sucursales/:id 	Eliminar sucursal
